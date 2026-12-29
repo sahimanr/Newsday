@@ -18,7 +18,8 @@ export class News extends Component {
         this.setState({ loading: true });
 
         try {
-            let url = `https://newsday-z1ie.onrender.com?category=${this.props.category}&page=${page}`;
+            let url = `https://newsday-z1ie.onrender.com/api/news?category=${this.props.category}&page=${page}`;
+
 
             let data = await fetch(url);
             let parsedData = await data.json();
